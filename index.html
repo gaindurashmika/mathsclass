@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="si">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ganitha Guruware | Class Website</title>
+    <meta name="description" content="Grade 6-11 math classes, timetable, past papers, downloads, online links, and video lessons." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="#">EduKids Math</a>
+        <nav class="nav-links">
+          <a href="#timetable">Time Table</a>
+          <a href="#downloads">Downloads</a>
+          <a href="#past-papers">Past Papers</a>
+          <a href="#online">Online Class</a>
+          <a href="#videos">Video Lessons</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button id="mobileMenuBtn" class="mobile-menu" aria-label="Menu">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1>Better Future For Your Kids</h1>
+            <p>Grade 6–11 ganitha pahasu karamu. Past papers, PDF notes, online classes saha video lessons ekathu.</p>
+            <div class="hero-cta">
+              <a href="#timetable" class="btn primary">Get Started</a>
+              <button id="unlockPaidBtn" class="btn outline">Unlock Paid Content</button>
+            </div>
+          </div>
+          <div class="hero-art">
+            <img src="https://images.unsplash.com/photo-1558021211-6d1403321394?q=80&w=1200&auto=format&fit=crop" alt="Students learning" />
+          </div>
+        </div>
+      </section>
+
+      <section id="timetable" class="section">
+        <div class="container">
+          <h2>Class Time Table (Grade 6–11)</h2>
+          <div id="timetableGrid" class="cards-grid"></div>
+        </div>
+      </section>
+
+      <section id="downloads" class="section alt">
+        <div class="container">
+          <h2>Notes & Assignments (PDF)</h2>
+          <div id="downloadsList" class="cards-grid"></div>
+        </div>
+      </section>
+
+      <section id="past-papers" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Past Papers</h2>
+            <div class="filters">
+              <select id="paperGradeFilter" aria-label="Filter by grade"></select>
+              <select id="paperYearFilter" aria-label="Filter by year"></select>
+            </div>
+          </div>
+          <div id="pastPapersList" class="cards-grid"></div>
+        </div>
+      </section>
+
+      <section id="online" class="section alt">
+        <div class="container">
+          <h2>Online Class Links</h2>
+          <div id="onlineLinks" class="cards-grid"></div>
+        </div>
+      </section>
+
+      <section id="videos" class="section">
+        <div class="container">
+          <h2>Video Lessons</h2>
+          <p class="muted">Free lessons balanna puluwan. Paid lessons access karanna Unlock karanna.</p>
+          <div id="videoGallery" class="video-grid"></div>
+        </div>
+      </section>
+
+      <section id="contact" class="section alt">
+        <div class="container contact-grid">
+          <div>
+            <h2>Contact & Location</h2>
+            <ul class="contact-list">
+              <li><strong>WhatsApp:</strong> <a id="whatsappLink" href="https://wa.me/94771185407" target="_blank" rel="noopener">+94 77 118 5407</a></li>
+              <li><strong>Mobile:</strong> <a href="tel:+94771185407">+94 77 118 5407</a></li>
+              <li><strong>Email:</strong> <a href="mailto:gandurashmika09@gmail.com">gandurashmika09@gmail.com</a></li>
+            </ul>
+            <p>Clz eka saha mama gena thorathuru me site eke thiyenawa. Ape class location map eka dakinna.</p>
+          </div>
+          <div class="map-wrap">
+            <iframe id="mapFrame" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126743.03122905294!2d79.7733323!3d6.9218382!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae2596a2f111111%3A0xaaaaaaaaaaaaaaa!2sColombo!5e0!3m2!1sen!2slk!4v1710000000000" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+   <footer class="site-footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h4 class="footer-heading">EduKids Math</h4>
+            <p>6 ශ්‍රේණියේ සිට 11 ශ්‍රේණිය දක්වා ගණිතය සරලව, මුල සිට ඉගෙන ගැනීමට શ્રેષ્ઠතම ස්ථානය. නවීන තාක්ෂණය සමගින් ඉගැන්වීම්.</p>
+          </div>
+          <div class="footer-column">
+            <h4 class="footer-heading">Quick Links</h4>
+            <ul>
+              <li><a href="#timetable">Time Table</a></li>
+              <li><a href="#downloads">Downloads</a></li>
+              <li><a href="#past-papers">Past Papers</a></li>
+              <li><a href="#online">Online Class</a></li>
+              <li><a href="#videos">Video Lessons</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4 class="footer-heading">Contact Us</h4>
+            <ul>
+              <li><strong>WhatsApp:</strong> <a href="https://wa.me/94771185407" target="_blank" rel="noopener">+94 77 118 5407</a></li>
+              <li><strong>Email:</strong> <a href="mailto:gandurashmika09@gmail.com">gandurashmika09@gmail.com</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p class="muted small">© <span id="year"></span> All rights reserved.</p>
+          <p class="small muted">Paid lessons access only for students who have completed payments.</p>
+        </div>
+      </div>
+    </footer>
+    ```
+
+    <dialog id="unlockDialog" class="modal">
+      <form method="dialog" class="modal-card" id="unlockForm">
+        <h3>Enter Access Code</h3>
+        <p class="muted small">Paid content unlock karanna access code ekak type karanna.</p>
+        <input type="password" id="accessCodeInput" placeholder="Access Code" required />
+        <div class="actions">
+          <button class="btn" value="cancel">Cancel</button>
+          <button class="btn primary" id="confirmUnlockBtn" value="default">Unlock</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+  </html>

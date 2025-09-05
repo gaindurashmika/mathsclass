@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="si">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Admin Panel | EduKids Math</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      main{padding:32px 0}
+      .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+      .stack{display:grid;gap:10px}
+      input,select,textarea{padding:10px;border:1px solid #e5e7eb;border-radius:10px}
+      textarea{min-height:100px}
+      .table{width:100%;border-collapse:collapse}
+      .table th,.table td{border-bottom:1px solid #e5e7eb;padding:8px;text-align:left}
+      .lock-screen{min-height:60vh;display:grid;place-items:center}
+      .lock-card{max-width:420px;width:92%;padding:24px;border:1px solid #e5e7eb;border-radius:16px;background:#fff;box-shadow:0 20px 40px rgba(0,0,0,.06)}
+      .hint{color:#6b7280;font-size:12px}
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="index.html">← Back to Site</a>
+        <div class="nav-links"><span class="badge">Admin</span></div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="lockScreen" class="lock-screen">
+        <div class="lock-card">
+          <h1>Admin Login</h1>
+          <p class="hint">Press Ctrl+Alt+A on the main site to open admin quickly.</p>
+          <div class="stack">
+            <label>Admin Password</label>
+            <input type="password" id="adminPassword" placeholder="Enter password" />
+            <div>
+              <button class="btn primary" id="loginBtn">Login</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid" id="adminSections" style="display:none">
+        <div class="card">
+          <h2>Add Note / Video / Paper</h2>
+          <div class="stack">
+            <select id="contentType">
+              <option value="download">PDF Note</option>
+              <option value="video">Video</option>
+              <option value="paper">Past Paper</option>
+              <option value="timetable">Timetable Slot</option>
+              <option value="online">Online Link</option>
+            </select>
+            <input id="title" placeholder="Title" />
+            <input id="url" placeholder="URL (PDF/YouTube/Zoom)" />
+            <div class="grid" style="grid-template-columns:1fr 1fr">
+              <input id="grade" placeholder="Grade (6-11)" />
+              <input id="year" placeholder="Year (for papers)" />
+            </div>
+            <label><input type="checkbox" id="paid" /> Paid content (videos only)</label>
+            <div>
+              <button class="btn primary" id="addBtn">Add</button>
+              <button class="btn" id="saveBtn">Save All</button>
+              <button class="btn" id="logoutBtn">Logout</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Current Data</h2>
+          <table class="table" id="dataTable"></table>
+        </div>
+      </section>
+    </main>
+
+    <script src="admin.js"></script>
+  </body>
+  </html>
